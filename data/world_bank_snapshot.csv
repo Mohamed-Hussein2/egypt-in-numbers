@@ -1,0 +1,876 @@
+country_code,country,year,indicator_code,indicator,unit,value
+EGY,Egypt,2000,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.37000382991766
+EGY,Egypt,2001,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.53525197391507
+EGY,Egypt,2002,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.39020402675627
+EGY,Egypt,2003,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.19345473756772
+EGY,Egypt,2004,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.09207161019908
+EGY,Egypt,2005,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.4717444710621
+EGY,Egypt,2006,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.84383819369884
+EGY,Egypt,2007,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.08782742675582
+EGY,Egypt,2008,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.15628356711522
+EGY,Egypt,2009,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.67359980000663
+EGY,Egypt,2010,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.14723485746742
+EGY,Egypt,2011,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.76457194806041
+EGY,Egypt,2012,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.22619979818487
+EGY,Egypt,2013,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.18546605363386
+EGY,Egypt,2014,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.91591188052836
+EGY,Egypt,2015,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.37201907781687
+EGY,Egypt,2016,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.34664345601914
+EGY,Egypt,2017,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.18122099961562
+EGY,Egypt,2018,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.33110861887155
+EGY,Egypt,2019,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.55209307084222
+EGY,Egypt,2020,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.55016483883115
+EGY,Egypt,2021,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.29064601193245
+EGY,Egypt,2022,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.58784560870467
+EGY,Egypt,2023,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.76028052279247
+EGY,Egypt,2024,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.3991692678251
+JOR,Jordan,2000,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.24571192079151
+JOR,Jordan,2001,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.26995757513606
+JOR,Jordan,2002,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.78380792679309
+JOR,Jordan,2003,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.16166755544363
+JOR,Jordan,2004,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.56721424236906
+JOR,Jordan,2005,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.1465948107994
+JOR,Jordan,2006,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.09297527811921
+JOR,Jordan,2007,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.17616995204655
+JOR,Jordan,2008,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.22038637280149
+JOR,Jordan,2009,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.11667226950634
+JOR,Jordan,2010,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.6377158262256
+JOR,Jordan,2011,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.90729315392207
+JOR,Jordan,2012,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.40465716535539
+JOR,Jordan,2013,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.72311205964112
+JOR,Jordan,2014,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.32287328047509
+JOR,Jordan,2015,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.52261671092148
+JOR,Jordan,2016,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.11166806967252
+JOR,Jordan,2017,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.50770398070352
+JOR,Jordan,2018,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.85383415616927
+JOR,Jordan,2019,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.85633006592765
+JOR,Jordan,2020,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-1.15257534158022
+JOR,Jordan,2021,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.75201276755828
+JOR,Jordan,2022,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.7468615450031
+JOR,Jordan,2023,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.12900102017251
+JOR,Jordan,2024,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.55605891810194
+MAR,Morocco,2000,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.58218091499747
+MAR,Morocco,2001,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.72182519577728
+MAR,Morocco,2002,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.73019737485745
+MAR,Morocco,2003,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.17110214953244
+MAR,Morocco,2004,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.57138016516208
+MAR,Morocco,2005,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.19224973015831
+MAR,Morocco,2006,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.7908200104027
+MAR,Morocco,2007,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.44106776690418
+MAR,Morocco,2008,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.68453936284732
+MAR,Morocco,2009,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.74576940136258
+MAR,Morocco,2010,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.49955709403216
+MAR,Morocco,2011,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.52464523319847
+MAR,Morocco,2012,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.06234368502997
+MAR,Morocco,2013,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.12221286860944
+MAR,Morocco,2014,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.7192440802029
+MAR,Morocco,2015,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.34458297635238
+MAR,Morocco,2016,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,0.52118550608968
+MAR,Morocco,2017,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.05789816173446
+MAR,Morocco,2018,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.06564133025955
+MAR,Morocco,2019,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.89097476137077
+MAR,Morocco,2020,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-7.17820744246774
+MAR,Morocco,2021,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.15473889823681
+MAR,Morocco,2022,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.81269242194809
+MAR,Morocco,2023,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.65564411017931
+MAR,Morocco,2024,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.79336515978963
+SAU,Saudi Arabia,2000,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.71813422138024
+SAU,Saudi Arabia,2001,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,0.344593196175438
+SAU,Saudi Arabia,2002,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-0.688390130317757
+SAU,Saudi Arabia,2003,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.76873381743964
+SAU,Saudi Arabia,2004,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.63100545880309
+SAU,Saudi Arabia,2005,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.94489623934835
+SAU,Saudi Arabia,2006,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.31348473625901
+SAU,Saudi Arabia,2007,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.21365396372528
+SAU,Saudi Arabia,2008,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.2379875365458
+SAU,Saudi Arabia,2009,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-1.06671711240203
+SAU,Saudi Arabia,2010,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.0395150823517
+SAU,Saudi Arabia,2011,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,11.758820686671
+SAU,Saudi Arabia,2012,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.76157382270968
+SAU,Saudi Arabia,2013,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.94563789152025
+SAU,Saudi Arabia,2014,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.02467158380668
+SAU,Saudi Arabia,2015,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.65512316652699
+SAU,Saudi Arabia,2016,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.70404739202878
+SAU,Saudi Arabia,2017,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.18210705878283
+SAU,Saudi Arabia,2018,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.2269508901591
+SAU,Saudi Arabia,2019,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.65158925617395
+SAU,Saudi Arabia,2020,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-3.80478901996312
+SAU,Saudi Arabia,2021,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.51959698325419
+SAU,Saudi Arabia,2022,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,12.0005874752929
+SAU,Saudi Arabia,2023,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,0.542592439393161
+SAU,Saudi Arabia,2024,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,2.64893068308965
+TUR,Turkey,2000,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.98528697817062
+TUR,Turkey,2001,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-5.45940838563062
+TUR,Turkey,2002,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,6.43550883793114
+TUR,Turkey,2003,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.79909321038525
+TUR,Turkey,2004,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,9.92540551918624
+TUR,Turkey,2005,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,9.11157745861635
+TUR,Turkey,2006,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.06762607623939
+TUR,Turkey,2007,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.10818513903604
+TUR,Turkey,2008,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,0.920118221365883
+TUR,Turkey,2009,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,-4.88269401706633
+TUR,Turkey,2010,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.54219848467686
+TUR,Turkey,2011,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,10.9799625273598
+TUR,Turkey,2012,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.80762696633448
+TUR,Turkey,2013,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,8.48825689298511
+TUR,Turkey,2014,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,4.60079447270559
+TUR,Turkey,2015,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.80557386628684
+TUR,Turkey,2016,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.32366508200445
+TUR,Turkey,2017,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,7.82585730002594
+TUR,Turkey,2018,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.46815306092219
+TUR,Turkey,2019,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.30162365464503
+TUR,Turkey,2020,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,1.80306247087255
+TUR,Turkey,2021,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,11.811094450607
+TUR,Turkey,2022,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.44122511322401
+TUR,Turkey,2023,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,5.04512369812289
+TUR,Turkey,2024,NY.GDP.MKTP.KD.ZG,GDP growth,annual %,3.3276230893799
+EGY,Egypt,2000,NY.GDP.PCAP.CD,GDP per capita,current US$,1366.09274372613
+EGY,Egypt,2001,NY.GDP.PCAP.CD,GDP per capita,current US$,1295.1374184163
+EGY,Egypt,2002,NY.GDP.PCAP.CD,GDP per capita,current US$,1116.82884626213
+EGY,Egypt,2003,NY.GDP.PCAP.CD,GDP per capita,current US$,1031.27556291284
+EGY,Egypt,2004,NY.GDP.PCAP.CD,GDP per capita,current US$,991.255689145253
+EGY,Egypt,2005,NY.GDP.PCAP.CD,GDP per capita,current US$,1105.53920713903
+EGY,Egypt,2006,NY.GDP.PCAP.CD,GDP per capita,current US$,1298.97900203124
+EGY,Egypt,2007,NY.GDP.PCAP.CD,GDP per capita,current US$,1547.74170735909
+EGY,Egypt,2008,NY.GDP.PCAP.CD,GDP per capita,current US$,1896.21594269779
+EGY,Egypt,2009,NY.GDP.PCAP.CD,GDP per capita,current US$,2161.63964573927
+EGY,Egypt,2010,NY.GDP.PCAP.CD,GDP per capita,current US$,2455.08194645282
+EGY,Egypt,2011,NY.GDP.PCAP.CD,GDP per capita,current US$,2590.64384891965
+EGY,Egypt,2012,NY.GDP.PCAP.CD,GDP per capita,current US$,2996.0677072015
+EGY,Egypt,2013,NY.GDP.PCAP.CD,GDP per capita,current US$,3025.52563552448
+EGY,Egypt,2014,NY.GDP.PCAP.CD,GDP per capita,current US$,3133.39102265541
+EGY,Egypt,2015,NY.GDP.PCAP.CD,GDP per capita,current US$,3306.98159414141
+EGY,Egypt,2016,NY.GDP.PCAP.CD,GDP per capita,current US$,3270.6287768197
+EGY,Egypt,2017,NY.GDP.PCAP.CD,GDP per capita,current US$,2395.10333299491
+EGY,Egypt,2018,NY.GDP.PCAP.CD,GDP per capita,current US$,2484.70315630508
+EGY,Egypt,2019,NY.GDP.PCAP.CD,GDP per capita,current US$,2962.98892023003
+EGY,Egypt,2020,NY.GDP.PCAP.CD,GDP per capita,current US$,3511.11381026379
+EGY,Egypt,2021,NY.GDP.PCAP.CD,GDP per capita,current US$,3827.35415374308
+EGY,Egypt,2022,NY.GDP.PCAP.CD,GDP per capita,current US$,4233.30783744856
+EGY,Egypt,2023,NY.GDP.PCAP.CD,GDP per capita,current US$,3456.78965212363
+EGY,Egypt,2024,NY.GDP.PCAP.CD,GDP per capita,current US$,3338.47371043679
+JOR,Jordan,2000,NY.GDP.PCAP.CD,GDP per capita,current US$,1570.61002940477
+JOR,Jordan,2001,NY.GDP.PCAP.CD,GDP per capita,current US$,1632.29454010563
+JOR,Jordan,2002,NY.GDP.PCAP.CD,GDP per capita,current US$,1706.26744384401
+JOR,Jordan,2003,NY.GDP.PCAP.CD,GDP per capita,current US$,1775.67625581432
+JOR,Jordan,2004,NY.GDP.PCAP.CD,GDP per capita,current US$,1940.08641342805
+JOR,Jordan,2005,NY.GDP.PCAP.CD,GDP per capita,current US$,2087.87079273635
+JOR,Jordan,2006,NY.GDP.PCAP.CD,GDP per capita,current US$,2342.63459574933
+JOR,Jordan,2007,NY.GDP.PCAP.CD,GDP per capita,current US$,2506.20599484139
+JOR,Jordan,2008,NY.GDP.PCAP.CD,GDP per capita,current US$,3669.83012701745
+JOR,Jordan,2009,NY.GDP.PCAP.CD,GDP per capita,current US$,3845.34388086274
+JOR,Jordan,2010,NY.GDP.PCAP.CD,GDP per capita,current US$,4139.04283161368
+JOR,Jordan,2011,NY.GDP.PCAP.CD,GDP per capita,current US$,4363.42800211536
+JOR,Jordan,2012,NY.GDP.PCAP.CD,GDP per capita,current US$,4593.83609729005
+JOR,Jordan,2013,NY.GDP.PCAP.CD,GDP per capita,current US$,4739.02253641778
+JOR,Jordan,2014,NY.GDP.PCAP.CD,GDP per capita,current US$,4610.60460269382
+JOR,Jordan,2015,NY.GDP.PCAP.CD,GDP per capita,current US$,4441.61896013754
+JOR,Jordan,2016,NY.GDP.PCAP.CD,GDP per capita,current US$,4366.06999647268
+JOR,Jordan,2017,NY.GDP.PCAP.CD,GDP per capita,current US$,4449.34618076611
+JOR,Jordan,2018,NY.GDP.PCAP.CD,GDP per capita,current US$,4533.97658437205
+JOR,Jordan,2019,NY.GDP.PCAP.CD,GDP per capita,current US$,4557.79334729121
+JOR,Jordan,2020,NY.GDP.PCAP.CD,GDP per capita,current US$,4411.48321838396
+JOR,Jordan,2021,NY.GDP.PCAP.CD,GDP per capita,current US$,4581.71967230365
+JOR,Jordan,2022,NY.GDP.PCAP.CD,GDP per capita,current US$,4754.41362207378
+JOR,Jordan,2023,NY.GDP.PCAP.CD,GDP per capita,current US$,4906.23543006639
+JOR,Jordan,2024,NY.GDP.PCAP.CD,GDP per capita,current US$,5073.92103605892
+MAR,Morocco,2000,NY.GDP.PCAP.CD,GDP per capita,current US$,1499.107421875
+MAR,Morocco,2001,NY.GDP.PCAP.CD,GDP per capita,current US$,1506.24523925781
+MAR,Morocco,2002,NY.GDP.PCAP.CD,GDP per capita,current US$,1596.02062988281
+MAR,Morocco,2003,NY.GDP.PCAP.CD,GDP per capita,current US$,1941.87255859375
+MAR,Morocco,2004,NY.GDP.PCAP.CD,GDP per capita,current US$,2183.55541992188
+MAR,Morocco,2005,NY.GDP.PCAP.CD,GDP per capita,current US$,2242.98828125
+MAR,Morocco,2006,NY.GDP.PCAP.CD,GDP per capita,current US$,2438.12646484375
+MAR,Morocco,2007,NY.GDP.PCAP.CD,GDP per capita,current US$,2755.5859375
+MAR,Morocco,2008,NY.GDP.PCAP.CD,GDP per capita,current US$,3183.20043945313
+MAR,Morocco,2009,NY.GDP.PCAP.CD,GDP per capita,current US$,3119.58862304688
+MAR,Morocco,2010,NY.GDP.PCAP.CD,GDP per capita,current US$,3067.9853515625
+MAR,Morocco,2011,NY.GDP.PCAP.CD,GDP per capita,current US$,3301.98876953125
+MAR,Morocco,2012,NY.GDP.PCAP.CD,GDP per capita,current US$,3164.17724609375
+MAR,Morocco,2013,NY.GDP.PCAP.CD,GDP per capita,current US$,3379.7431640625
+MAR,Morocco,2014,NY.GDP.PCAP.CD,GDP per capita,current US$,3435.40698242188
+MAR,Morocco,2015,NY.GDP.PCAP.CD,GDP per capita,current US$,3146.24780273438
+MAR,Morocco,2016,NY.GDP.PCAP.CD,GDP per capita,current US$,3140.85546875
+MAR,Morocco,2017,NY.GDP.PCAP.CD,GDP per capita,current US$,3296.52661132813
+MAR,Morocco,2018,NY.GDP.PCAP.CD,GDP per capita,current US$,3501.69799804688
+MAR,Morocco,2019,NY.GDP.PCAP.CD,GDP per capita,current US$,3508.09765625
+MAR,Morocco,2020,NY.GDP.PCAP.CD,GDP per capita,current US$,3268.0302734375
+MAR,Morocco,2021,NY.GDP.PCAP.CD,GDP per capita,current US$,3785.93627929688
+MAR,Morocco,2022,NY.GDP.PCAP.CD,GDP per capita,current US$,3463.1376953125
+MAR,Morocco,2023,NY.GDP.PCAP.CD,GDP per capita,current US$,3813.72607421875
+MAR,Morocco,2024,NY.GDP.PCAP.CD,GDP per capita,current US$,4153.1943359375
+SAU,Saudi Arabia,2000,NY.GDP.PCAP.CD,GDP per capita,current US$,11714.5623675159
+SAU,Saudi Arabia,2001,NY.GDP.PCAP.CD,GDP per capita,current US$,10805.311325122
+SAU,Saudi Arabia,2002,NY.GDP.PCAP.CD,GDP per capita,current US$,10586.0543471363
+SAU,Saudi Arabia,2003,NY.GDP.PCAP.CD,GDP per capita,current US$,11487.220410693
+SAU,Saudi Arabia,2004,NY.GDP.PCAP.CD,GDP per capita,current US$,13154.4978989446
+SAU,Saudi Arabia,2005,NY.GDP.PCAP.CD,GDP per capita,current US$,15975.7473782258
+SAU,Saudi Arabia,2006,NY.GDP.PCAP.CD,GDP per capita,current US$,17563.6145370639
+SAU,Saudi Arabia,2007,NY.GDP.PCAP.CD,GDP per capita,current US$,18596.1502627898
+SAU,Saudi Arabia,2008,NY.GDP.PCAP.CD,GDP per capita,current US$,22320.4888964331
+SAU,Saudi Arabia,2009,NY.GDP.PCAP.CD,GDP per capita,current US$,17718.3911648365
+SAU,Saudi Arabia,2010,NY.GDP.PCAP.CD,GDP per capita,current US$,22028.3901426586
+SAU,Saudi Arabia,2011,NY.GDP.PCAP.CD,GDP per capita,current US$,27126.7498747702
+SAU,Saudi Arabia,2012,NY.GDP.PCAP.CD,GDP per capita,current US$,28733.4375513452
+SAU,Saudi Arabia,2013,NY.GDP.PCAP.CD,GDP per capita,current US$,27865.465604962
+SAU,Saudi Arabia,2014,NY.GDP.PCAP.CD,GDP per capita,current US$,27805.4850319422
+SAU,Saudi Arabia,2015,NY.GDP.PCAP.CD,GDP per capita,current US$,23256.1549553531
+SAU,Saudi Arabia,2016,NY.GDP.PCAP.CD,GDP per capita,current US$,22267.7217050387
+SAU,Saudi Arabia,2017,NY.GDP.PCAP.CD,GDP per capita,current US$,23929.2907135982
+SAU,Saudi Arabia,2018,NY.GDP.PCAP.CD,GDP per capita,current US$,29360.0658968566
+SAU,Saudi Arabia,2019,NY.GDP.PCAP.CD,GDP per capita,current US$,29566.7933827436
+SAU,Saudi Arabia,2020,NY.GDP.PCAP.CD,GDP per capita,current US$,24338.8307301067
+SAU,Saudi Arabia,2021,NY.GDP.PCAP.CD,GDP per capita,current US$,31920.7653655643
+SAU,Saudi Arabia,2022,NY.GDP.PCAP.CD,GDP per capita,current US$,38510.2276211037
+SAU,Saudi Arabia,2023,NY.GDP.PCAP.CD,GDP per capita,current US$,36156.8562500172
+SAU,Saudi Arabia,2024,NY.GDP.PCAP.CD,GDP per capita,current US$,35527.786181866
+TUR,Turkey,2000,NY.GDP.PCAP.CD,GDP per capita,current US$,4199.3798635759
+TUR,Turkey,2001,NY.GDP.PCAP.CD,GDP per capita,current US$,3052.2256706793
+TUR,Turkey,2002,NY.GDP.PCAP.CD,GDP per capita,current US$,3591.08628982587
+TUR,Turkey,2003,NY.GDP.PCAP.CD,GDP per capita,current US$,4649.63668068586
+TUR,Turkey,2004,NY.GDP.PCAP.CD,GDP per capita,current US$,5979.6054216148
+TUR,Turkey,2005,NY.GDP.PCAP.CD,GDP per capita,current US$,7331.85429430255
+TUR,Turkey,2006,NY.GDP.PCAP.CD,GDP per capita,current US$,7990.08251407245
+TUR,Turkey,2007,NY.GDP.PCAP.CD,GDP per capita,current US$,9766.91734545294
+TUR,Turkey,2008,NY.GDP.PCAP.CD,GDP per capita,current US$,10913.4079047769
+TUR,Turkey,2009,NY.GDP.PCAP.CD,GDP per capita,current US$,9076.92472236977
+TUR,Turkey,2010,NY.GDP.PCAP.CD,GDP per capita,current US$,10698.9699409757
+TUR,Turkey,2011,NY.GDP.PCAP.CD,GDP per capita,current US$,11373.6355760885
+TUR,Turkey,2012,NY.GDP.PCAP.CD,GDP per capita,current US$,11776.7593362033
+TUR,Turkey,2013,NY.GDP.PCAP.CD,GDP per capita,current US$,12635.5570016068
+TUR,Turkey,2014,NY.GDP.PCAP.CD,GDP per capita,current US$,12209.3862327674
+TUR,Turkey,2015,NY.GDP.PCAP.CD,GDP per capita,current US$,11064.6494504662
+TUR,Turkey,2016,NY.GDP.PCAP.CD,GDP per capita,current US$,10984.3643169061
+TUR,Turkey,2017,NY.GDP.PCAP.CD,GDP per capita,current US$,10756.3877677883
+TUR,Turkey,2018,NY.GDP.PCAP.CD,GDP per capita,current US$,9684.11819884721
+TUR,Turkey,2019,NY.GDP.PCAP.CD,GDP per capita,current US$,9395.23378001368
+TUR,Turkey,2020,NY.GDP.PCAP.CD,GDP per capita,current US$,8798.11791709313
+TUR,Turkey,2021,NY.GDP.PCAP.CD,GDP per capita,current US$,9981.76398411336
+TUR,Turkey,2022,NY.GDP.PCAP.CD,GDP per capita,current US$,10897.8397861365
+TUR,Turkey,2023,NY.GDP.PCAP.CD,GDP per capita,current US$,13375.0947282864
+TUR,Turkey,2024,NY.GDP.PCAP.CD,GDP per capita,current US$,15892.7157287241
+EGY,Egypt,2000,FP.CPI.TOTL.ZG,Inflation,annual %,2.68380535348546
+EGY,Egypt,2001,FP.CPI.TOTL.ZG,Inflation,annual %,2.26975720475955
+EGY,Egypt,2002,FP.CPI.TOTL.ZG,Inflation,annual %,2.73723855000334
+EGY,Egypt,2003,FP.CPI.TOTL.ZG,Inflation,annual %,4.50777636319303
+EGY,Egypt,2004,FP.CPI.TOTL.ZG,Inflation,annual %,11.2706193320519
+EGY,Egypt,2005,FP.CPI.TOTL.ZG,Inflation,annual %,4.86939696871988
+EGY,Egypt,2006,FP.CPI.TOTL.ZG,Inflation,annual %,7.64452644526434
+EGY,Egypt,2007,FP.CPI.TOTL.ZG,Inflation,annual %,9.31896905799229
+EGY,Egypt,2008,FP.CPI.TOTL.ZG,Inflation,annual %,18.3168316831684
+EGY,Egypt,2009,FP.CPI.TOTL.ZG,Inflation,annual %,11.7634954386443
+EGY,Egypt,2010,FP.CPI.TOTL.ZG,Inflation,annual %,11.2651882653185
+EGY,Egypt,2011,FP.CPI.TOTL.ZG,Inflation,annual %,10.0649259874818
+EGY,Egypt,2012,FP.CPI.TOTL.ZG,Inflation,annual %,7.11172943343082
+EGY,Egypt,2013,FP.CPI.TOTL.ZG,Inflation,annual %,9.4697198106492
+EGY,Egypt,2014,FP.CPI.TOTL.ZG,Inflation,annual %,10.0702154687481
+EGY,Egypt,2015,FP.CPI.TOTL.ZG,Inflation,annual %,10.370490343517
+EGY,Egypt,2016,FP.CPI.TOTL.ZG,Inflation,annual %,13.8136062148289
+EGY,Egypt,2017,FP.CPI.TOTL.ZG,Inflation,annual %,29.5066083940038
+EGY,Egypt,2018,FP.CPI.TOTL.ZG,Inflation,annual %,14.4014657807421
+EGY,Egypt,2019,FP.CPI.TOTL.ZG,Inflation,annual %,9.15279959324803
+EGY,Egypt,2020,FP.CPI.TOTL.ZG,Inflation,annual %,5.04493288977538
+EGY,Egypt,2021,FP.CPI.TOTL.ZG,Inflation,annual %,5.21404940513042
+EGY,Egypt,2022,FP.CPI.TOTL.ZG,Inflation,annual %,13.8956609775177
+EGY,Egypt,2023,FP.CPI.TOTL.ZG,Inflation,annual %,33.8847763115546
+EGY,Egypt,2024,FP.CPI.TOTL.ZG,Inflation,annual %,28.2705899322082
+JOR,Jordan,2000,FP.CPI.TOTL.ZG,Inflation,annual %,0.666880925597959
+JOR,Jordan,2001,FP.CPI.TOTL.ZG,Inflation,annual %,1.77220437351016
+JOR,Jordan,2002,FP.CPI.TOTL.ZG,Inflation,annual %,1.83299389002049
+JOR,Jordan,2003,FP.CPI.TOTL.ZG,Inflation,annual %,1.62999999999998
+JOR,Jordan,2004,FP.CPI.TOTL.ZG,Inflation,annual %,3.36186821476601
+JOR,Jordan,2005,FP.CPI.TOTL.ZG,Inflation,annual %,3.4936853461953
+JOR,Jordan,2006,FP.CPI.TOTL.ZG,Inflation,annual %,6.25172466656443
+JOR,Jordan,2007,FP.CPI.TOTL.ZG,Inflation,annual %,4.74390639021647
+JOR,Jordan,2008,FP.CPI.TOTL.ZG,Inflation,annual %,13.9712310012729
+JOR,Jordan,2009,FP.CPI.TOTL.ZG,Inflation,annual %,-0.739069743144776
+JOR,Jordan,2010,FP.CPI.TOTL.ZG,Inflation,annual %,4.84551875852116
+JOR,Jordan,2011,FP.CPI.TOTL.ZG,Inflation,annual %,4.1624416292779
+JOR,Jordan,2012,FP.CPI.TOTL.ZG,Inflation,annual %,4.5152295667099
+JOR,Jordan,2013,FP.CPI.TOTL.ZG,Inflation,annual %,4.82462314269537
+JOR,Jordan,2014,FP.CPI.TOTL.ZG,Inflation,annual %,2.89947905006057
+JOR,Jordan,2015,FP.CPI.TOTL.ZG,Inflation,annual %,-0.876851359704049
+JOR,Jordan,2016,FP.CPI.TOTL.ZG,Inflation,annual %,-0.778430463054141
+JOR,Jordan,2017,FP.CPI.TOTL.ZG,Inflation,annual %,3.32389447576097
+JOR,Jordan,2018,FP.CPI.TOTL.ZG,Inflation,annual %,4.46231108475481
+JOR,Jordan,2019,FP.CPI.TOTL.ZG,Inflation,annual %,0.7615140472656
+JOR,Jordan,2020,FP.CPI.TOTL.ZG,Inflation,annual %,0.333294350628378
+JOR,Jordan,2021,FP.CPI.TOTL.ZG,Inflation,annual %,1.34609377243117
+JOR,Jordan,2022,FP.CPI.TOTL.ZG,Inflation,annual %,4.22915568897117
+JOR,Jordan,2023,FP.CPI.TOTL.ZG,Inflation,annual %,2.08486986327133
+JOR,Jordan,2024,FP.CPI.TOTL.ZG,Inflation,annual %,1.55659611283952
+MAR,Morocco,2000,FP.CPI.TOTL.ZG,Inflation,annual %,1.89463456763464
+MAR,Morocco,2001,FP.CPI.TOTL.ZG,Inflation,annual %,0.619801875297975
+MAR,Morocco,2002,FP.CPI.TOTL.ZG,Inflation,annual %,2.79561966936936
+MAR,Morocco,2003,FP.CPI.TOTL.ZG,Inflation,annual %,1.16773367477592
+MAR,Morocco,2004,FP.CPI.TOTL.ZG,Inflation,annual %,1.49344403381774
+MAR,Morocco,2005,FP.CPI.TOTL.ZG,Inflation,annual %,0.98264166001595
+MAR,Morocco,2006,FP.CPI.TOTL.ZG,Inflation,annual %,3.2847616695481
+MAR,Morocco,2007,FP.CPI.TOTL.ZG,Inflation,annual %,2.04208512673344
+MAR,Morocco,2008,FP.CPI.TOTL.ZG,Inflation,annual %,3.71484311494064
+MAR,Morocco,2009,FP.CPI.TOTL.ZG,Inflation,annual %,0.971862998667636
+MAR,Morocco,2010,FP.CPI.TOTL.ZG,Inflation,annual %,0.993557401226392
+MAR,Morocco,2011,FP.CPI.TOTL.ZG,Inflation,annual %,0.9069249096918
+MAR,Morocco,2012,FP.CPI.TOTL.ZG,Inflation,annual %,1.28712240079219
+MAR,Morocco,2013,FP.CPI.TOTL.ZG,Inflation,annual %,1.88065466724085
+MAR,Morocco,2014,FP.CPI.TOTL.ZG,Inflation,annual %,0.442310053557047
+MAR,Morocco,2015,FP.CPI.TOTL.ZG,Inflation,annual %,1.5579071134626
+MAR,Morocco,2016,FP.CPI.TOTL.ZG,Inflation,annual %,1.63531114327064
+MAR,Morocco,2017,FP.CPI.TOTL.ZG,Inflation,annual %,0.754663249323618
+MAR,Morocco,2018,FP.CPI.TOTL.ZG,Inflation,annual %,1.80391671141895
+MAR,Morocco,2019,FP.CPI.TOTL.ZG,Inflation,annual %,0.303386036590383
+MAR,Morocco,2020,FP.CPI.TOTL.ZG,Inflation,annual %,0.70596866133826
+MAR,Morocco,2021,FP.CPI.TOTL.ZG,Inflation,annual %,1.40195883962005
+MAR,Morocco,2022,FP.CPI.TOTL.ZG,Inflation,annual %,6.65704202759066
+MAR,Morocco,2023,FP.CPI.TOTL.ZG,Inflation,annual %,6.0911415250414
+MAR,Morocco,2024,FP.CPI.TOTL.ZG,Inflation,annual %,0.985256592004506
+SAU,Saudi Arabia,2000,FP.CPI.TOTL.ZG,Inflation,annual %,-1.12500343928819
+SAU,Saudi Arabia,2001,FP.CPI.TOTL.ZG,Inflation,annual %,-1.12094323852561
+SAU,Saudi Arabia,2002,FP.CPI.TOTL.ZG,Inflation,annual %,0.247188093844866
+SAU,Saudi Arabia,2003,FP.CPI.TOTL.ZG,Inflation,annual %,0.612192593524825
+SAU,Saudi Arabia,2004,FP.CPI.TOTL.ZG,Inflation,annual %,0.515508434984385
+SAU,Saudi Arabia,2005,FP.CPI.TOTL.ZG,Inflation,annual %,0.479231474171505
+SAU,Saudi Arabia,2006,FP.CPI.TOTL.ZG,Inflation,annual %,2.20901739091994
+SAU,Saudi Arabia,2007,FP.CPI.TOTL.ZG,Inflation,annual %,4.16782618643365
+SAU,Saudi Arabia,2008,FP.CPI.TOTL.ZG,Inflation,annual %,9.8702474187589
+SAU,Saudi Arabia,2009,FP.CPI.TOTL.ZG,Inflation,annual %,5.05722254201533
+SAU,Saudi Arabia,2010,FP.CPI.TOTL.ZG,Inflation,annual %,5.33942009743968
+SAU,Saudi Arabia,2011,FP.CPI.TOTL.ZG,Inflation,annual %,5.82621631903492
+SAU,Saudi Arabia,2012,FP.CPI.TOTL.ZG,Inflation,annual %,2.86627149191122
+SAU,Saudi Arabia,2013,FP.CPI.TOTL.ZG,Inflation,annual %,3.12180604247056
+SAU,Saudi Arabia,2014,FP.CPI.TOTL.ZG,Inflation,annual %,1.83519833975362
+SAU,Saudi Arabia,2015,FP.CPI.TOTL.ZG,Inflation,annual %,1.18395043440954
+SAU,Saudi Arabia,2016,FP.CPI.TOTL.ZG,Inflation,annual %,2.91657616797142
+SAU,Saudi Arabia,2017,FP.CPI.TOTL.ZG,Inflation,annual %,-0.859586773607416
+SAU,Saudi Arabia,2018,FP.CPI.TOTL.ZG,Inflation,annual %,2.4733093049351
+SAU,Saudi Arabia,2019,FP.CPI.TOTL.ZG,Inflation,annual %,-2.03668661515358
+SAU,Saudi Arabia,2020,FP.CPI.TOTL.ZG,Inflation,annual %,3.18677098411784
+SAU,Saudi Arabia,2021,FP.CPI.TOTL.ZG,Inflation,annual %,3.12995508227416
+SAU,Saudi Arabia,2022,FP.CPI.TOTL.ZG,Inflation,annual %,2.5441644569453
+SAU,Saudi Arabia,2023,FP.CPI.TOTL.ZG,Inflation,annual %,2.47391224946225
+SAU,Saudi Arabia,2024,FP.CPI.TOTL.ZG,Inflation,annual %,1.50098521057891
+TUR,Turkey,2000,FP.CPI.TOTL.ZG,Inflation,annual %,54.9153700139238
+TUR,Turkey,2001,FP.CPI.TOTL.ZG,Inflation,annual %,54.4002014152934
+TUR,Turkey,2002,FP.CPI.TOTL.ZG,Inflation,annual %,44.9641266765598
+TUR,Turkey,2003,FP.CPI.TOTL.ZG,Inflation,annual %,21.6024275567053
+TUR,Turkey,2004,FP.CPI.TOTL.ZG,Inflation,annual %,8.59826408463216
+TUR,Turkey,2005,FP.CPI.TOTL.ZG,Inflation,annual %,8.18323987782306
+TUR,Turkey,2006,FP.CPI.TOTL.ZG,Inflation,annual %,9.59734678405425
+TUR,Turkey,2007,FP.CPI.TOTL.ZG,Inflation,annual %,8.75618593554824
+TUR,Turkey,2008,FP.CPI.TOTL.ZG,Inflation,annual %,10.444127496627
+TUR,Turkey,2009,FP.CPI.TOTL.ZG,Inflation,annual %,6.25097928459433
+TUR,Turkey,2010,FP.CPI.TOTL.ZG,Inflation,annual %,8.56644062481412
+TUR,Turkey,2011,FP.CPI.TOTL.ZG,Inflation,annual %,6.4718820256722
+TUR,Turkey,2012,FP.CPI.TOTL.ZG,Inflation,annual %,8.89156955351783
+TUR,Turkey,2013,FP.CPI.TOTL.ZG,Inflation,annual %,7.49308913314732
+TUR,Turkey,2014,FP.CPI.TOTL.ZG,Inflation,annual %,8.8545718967802
+TUR,Turkey,2015,FP.CPI.TOTL.ZG,Inflation,annual %,7.67085521554052
+TUR,Turkey,2016,FP.CPI.TOTL.ZG,Inflation,annual %,7.7751335303658
+TUR,Turkey,2017,FP.CPI.TOTL.ZG,Inflation,annual %,11.1443085201022
+TUR,Turkey,2018,FP.CPI.TOTL.ZG,Inflation,annual %,16.3324781477783
+TUR,Turkey,2019,FP.CPI.TOTL.ZG,Inflation,annual %,15.176809642769
+TUR,Turkey,2020,FP.CPI.TOTL.ZG,Inflation,annual %,12.2789597724893
+TUR,Turkey,2021,FP.CPI.TOTL.ZG,Inflation,annual %,19.5964927532842
+TUR,Turkey,2022,FP.CPI.TOTL.ZG,Inflation,annual %,72.3088300496956
+TUR,Turkey,2023,FP.CPI.TOTL.ZG,Inflation,annual %,53.8594084019764
+TUR,Turkey,2024,FP.CPI.TOTL.ZG,Inflation,annual %,58.5064492168435
+EGY,Egypt,2000,IT.NET.USER.ZS,Internet users,% of population,0.641265037504813
+EGY,Egypt,2001,IT.NET.USER.ZS,Internet users,% of population,0.838945611477604
+EGY,Egypt,2002,IT.NET.USER.ZS,Internet users,% of population,2.71999971465421
+EGY,Egypt,2003,IT.NET.USER.ZS,Internet users,% of population,4.03788510706701
+EGY,Egypt,2004,IT.NET.USER.ZS,Internet users,% of population,11.92
+EGY,Egypt,2005,IT.NET.USER.ZS,Internet users,% of population,12.75
+EGY,Egypt,2006,IT.NET.USER.ZS,Internet users,% of population,13.66
+EGY,Egypt,2007,IT.NET.USER.ZS,Internet users,% of population,16.03
+EGY,Egypt,2008,IT.NET.USER.ZS,Internet users,% of population,18.01
+EGY,Egypt,2009,IT.NET.USER.ZS,Internet users,% of population,20
+EGY,Egypt,2010,IT.NET.USER.ZS,Internet users,% of population,21.6
+EGY,Egypt,2011,IT.NET.USER.ZS,Internet users,% of population,25.6
+EGY,Egypt,2012,IT.NET.USER.ZS,Internet users,% of population,26.4
+EGY,Egypt,2013,IT.NET.USER.ZS,Internet users,% of population,29.4
+EGY,Egypt,2014,IT.NET.USER.ZS,Internet users,% of population,33.8946039115275
+EGY,Egypt,2015,IT.NET.USER.ZS,Internet users,% of population,37.8193834276939
+EGY,Egypt,2016,IT.NET.USER.ZS,Internet users,% of population,41.2480670885772
+EGY,Egypt,2017,IT.NET.USER.ZS,Internet users,% of population,44.9502042452857
+EGY,Egypt,2018,IT.NET.USER.ZS,Internet users,% of population,46.92433676792
+EGY,Egypt,2019,IT.NET.USER.ZS,Internet users,% of population,57.2828663990195
+EGY,Egypt,2020,IT.NET.USER.ZS,Internet users,% of population,71.91420096
+EGY,Egypt,2021,IT.NET.USER.ZS,Internet users,% of population,72.05599976
+EGY,Egypt,2022,IT.NET.USER.ZS,Internet users,% of population,72.19806556
+EGY,Egypt,2023,IT.NET.USER.ZS,Internet users,% of population,74.01190186
+EGY,Egypt,2024,IT.NET.USER.ZS,Internet users,% of population,74.64839935
+JOR,Jordan,2000,IT.NET.USER.ZS,Internet users,% of population,2.62327542156362
+JOR,Jordan,2001,IT.NET.USER.ZS,Internet users,% of population,4.70571958094159
+JOR,Jordan,2002,IT.NET.USER.ZS,Internet users,% of population,6.02553241191204
+JOR,Jordan,2003,IT.NET.USER.ZS,Internet users,% of population,8.46600501623938
+JOR,Jordan,2004,IT.NET.USER.ZS,Internet users,% of population,11.6587413706379
+JOR,Jordan,2005,IT.NET.USER.ZS,Internet users,% of population,12.93290043
+JOR,Jordan,2006,IT.NET.USER.ZS,Internet users,% of population,13.86709976
+JOR,Jordan,2007,IT.NET.USER.ZS,Internet users,% of population,20
+JOR,Jordan,2008,IT.NET.USER.ZS,Internet users,% of population,23
+JOR,Jordan,2009,IT.NET.USER.ZS,Internet users,% of population,26
+JOR,Jordan,2010,IT.NET.USER.ZS,Internet users,% of population,27.2
+JOR,Jordan,2011,IT.NET.USER.ZS,Internet users,% of population,34.9
+JOR,Jordan,2012,IT.NET.USER.ZS,Internet users,% of population,37
+JOR,Jordan,2013,IT.NET.USER.ZS,Internet users,% of population,41.4
+JOR,Jordan,2014,IT.NET.USER.ZS,Internet users,% of population,46.2
+JOR,Jordan,2015,IT.NET.USER.ZS,Internet users,% of population,54.22000122
+JOR,Jordan,2016,IT.NET.USER.ZS,Internet users,% of population,56.15000153
+JOR,Jordan,2017,IT.NET.USER.ZS,Internet users,% of population,64.5
+JOR,Jordan,2018,IT.NET.USER.ZS,Internet users,% of population,65.2
+JOR,Jordan,2019,IT.NET.USER.ZS,Internet users,% of population,70.08470154
+JOR,Jordan,2020,IT.NET.USER.ZS,Internet users,% of population,78.4178009
+JOR,Jordan,2021,IT.NET.USER.ZS,Internet users,% of population,85.999997
+JOR,Jordan,2022,IT.NET.USER.ZS,Internet users,% of population,90.4999984
+JOR,Jordan,2023,IT.NET.USER.ZS,Internet users,% of population,92.53443944
+JOR,Jordan,2024,IT.NET.USER.ZS,Internet users,% of population,95.62244985
+MAR,Morocco,2000,IT.NET.USER.ZS,Internet users,% of population,0.693791244805455
+MAR,Morocco,2001,IT.NET.USER.ZS,Internet users,% of population,1.37143810096418
+MAR,Morocco,2002,IT.NET.USER.ZS,Internet users,% of population,2.37325319241544
+MAR,Morocco,2003,IT.NET.USER.ZS,Internet users,% of population,3.35336668122363
+MAR,Morocco,2004,IT.NET.USER.ZS,Internet users,% of population,11.6079347729582
+MAR,Morocco,2005,IT.NET.USER.ZS,Internet users,% of population,15.0844445240204
+MAR,Morocco,2006,IT.NET.USER.ZS,Internet users,% of population,19.7711915653115
+MAR,Morocco,2007,IT.NET.USER.ZS,Internet users,% of population,21.5
+MAR,Morocco,2008,IT.NET.USER.ZS,Internet users,% of population,33.1
+MAR,Morocco,2009,IT.NET.USER.ZS,Internet users,% of population,41.3
+MAR,Morocco,2010,IT.NET.USER.ZS,Internet users,% of population,52
+MAR,Morocco,2011,IT.NET.USER.ZS,Internet users,% of population,46.107482597
+MAR,Morocco,2012,IT.NET.USER.ZS,Internet users,% of population,55.4160531914894
+MAR,Morocco,2013,IT.NET.USER.ZS,Internet users,% of population,56
+MAR,Morocco,2014,IT.NET.USER.ZS,Internet users,% of population,56.7746379160074
+MAR,Morocco,2015,IT.NET.USER.ZS,Internet users,% of population,57.0799993486116
+MAR,Morocco,2016,IT.NET.USER.ZS,Internet users,% of population,58.271236420398
+MAR,Morocco,2017,IT.NET.USER.ZS,Internet users,% of population,61.7622120123071
+MAR,Morocco,2018,IT.NET.USER.ZS,Internet users,% of population,64.8038651924043
+MAR,Morocco,2019,IT.NET.USER.ZS,Internet users,% of population,84.1203630467602
+MAR,Morocco,2020,IT.NET.USER.ZS,Internet users,% of population,84.12036305
+MAR,Morocco,2021,IT.NET.USER.ZS,Internet users,% of population,88.13031937
+MAR,Morocco,2022,IT.NET.USER.ZS,Internet users,% of population,89.9
+MAR,Morocco,2023,IT.NET.USER.ZS,Internet users,% of population,91
+MAR,Morocco,2024,IT.NET.USER.ZS,Internet users,% of population,91.2
+SAU,Saudi Arabia,2000,IT.NET.USER.ZS,Internet users,% of population,2.21069180908888
+SAU,Saudi Arabia,2001,IT.NET.USER.ZS,Internet users,% of population,4.6810531658103
+SAU,Saudi Arabia,2002,IT.NET.USER.ZS,Internet users,% of population,6.38470501955932
+SAU,Saudi Arabia,2003,IT.NET.USER.ZS,Internet users,% of population,8.00158289090878
+SAU,Saudi Arabia,2004,IT.NET.USER.ZS,Internet users,% of population,10.2345329969583
+SAU,Saudi Arabia,2005,IT.NET.USER.ZS,Internet users,% of population,12.7050359882849
+SAU,Saudi Arabia,2006,IT.NET.USER.ZS,Internet users,% of population,19.4595543513634
+SAU,Saudi Arabia,2007,IT.NET.USER.ZS,Internet users,% of population,30
+SAU,Saudi Arabia,2008,IT.NET.USER.ZS,Internet users,% of population,36
+SAU,Saudi Arabia,2009,IT.NET.USER.ZS,Internet users,% of population,38
+SAU,Saudi Arabia,2010,IT.NET.USER.ZS,Internet users,% of population,41
+SAU,Saudi Arabia,2011,IT.NET.USER.ZS,Internet users,% of population,47.5
+SAU,Saudi Arabia,2012,IT.NET.USER.ZS,Internet users,% of population,54
+SAU,Saudi Arabia,2013,IT.NET.USER.ZS,Internet users,% of population,60.5
+SAU,Saudi Arabia,2014,IT.NET.USER.ZS,Internet users,% of population,64.713657369019
+SAU,Saudi Arabia,2015,IT.NET.USER.ZS,Internet users,% of population,69.6162358014004
+SAU,Saudi Arabia,2016,IT.NET.USER.ZS,Internet users,% of population,74.8792746891625
+SAU,Saudi Arabia,2017,IT.NET.USER.ZS,Internet users,% of population,94.1755996113911
+SAU,Saudi Arabia,2018,IT.NET.USER.ZS,Internet users,% of population,93.3100018480347
+SAU,Saudi Arabia,2019,IT.NET.USER.ZS,Internet users,% of population,95.7247355953812
+SAU,Saudi Arabia,2020,IT.NET.USER.ZS,Internet users,% of population,97.8623325
+SAU,Saudi Arabia,2021,IT.NET.USER.ZS,Internet users,% of population,100
+SAU,Saudi Arabia,2022,IT.NET.USER.ZS,Internet users,% of population,100
+SAU,Saudi Arabia,2023,IT.NET.USER.ZS,Internet users,% of population,100
+SAU,Saudi Arabia,2024,IT.NET.USER.ZS,Internet users,% of population,100
+TUR,Turkey,2000,IT.NET.USER.ZS,Internet users,% of population,3.761685035075
+TUR,Turkey,2001,IT.NET.USER.ZS,Internet users,% of population,5.18948146078506
+TUR,Turkey,2002,IT.NET.USER.ZS,Internet users,% of population,11.38
+TUR,Turkey,2003,IT.NET.USER.ZS,Internet users,% of population,12.33
+TUR,Turkey,2004,IT.NET.USER.ZS,Internet users,% of population,14.58
+TUR,Turkey,2005,IT.NET.USER.ZS,Internet users,% of population,15.46
+TUR,Turkey,2006,IT.NET.USER.ZS,Internet users,% of population,18.24
+TUR,Turkey,2007,IT.NET.USER.ZS,Internet users,% of population,28.63
+TUR,Turkey,2008,IT.NET.USER.ZS,Internet users,% of population,34.37
+TUR,Turkey,2009,IT.NET.USER.ZS,Internet users,% of population,36.4
+TUR,Turkey,2010,IT.NET.USER.ZS,Internet users,% of population,39.82
+TUR,Turkey,2011,IT.NET.USER.ZS,Internet users,% of population,43.065710430925
+TUR,Turkey,2012,IT.NET.USER.ZS,Internet users,% of population,45.13
+TUR,Turkey,2013,IT.NET.USER.ZS,Internet users,% of population,46.25
+TUR,Turkey,2014,IT.NET.USER.ZS,Internet users,% of population,51.0373665521645
+TUR,Turkey,2015,IT.NET.USER.ZS,Internet users,% of population,53.7449791423583
+TUR,Turkey,2016,IT.NET.USER.ZS,Internet users,% of population,58.3477340145685
+TUR,Turkey,2017,IT.NET.USER.ZS,Internet users,% of population,64.6846176835371
+TUR,Turkey,2018,IT.NET.USER.ZS,Internet users,% of population,71.0427608433809
+TUR,Turkey,2019,IT.NET.USER.ZS,Internet users,% of population,73.9767022871511
+TUR,Turkey,2020,IT.NET.USER.ZS,Internet users,% of population,77.6695605
+TUR,Turkey,2021,IT.NET.USER.ZS,Internet users,% of population,81.40843745
+TUR,Turkey,2022,IT.NET.USER.ZS,Internet users,% of population,83.43716576
+TUR,Turkey,2023,IT.NET.USER.ZS,Internet users,% of population,85.96074155
+TUR,Turkey,2024,IT.NET.USER.ZS,Internet users,% of population,87.3078767
+EGY,Egypt,2000,SP.DYN.LE00.IN,Life expectancy,years,67.332
+EGY,Egypt,2001,SP.DYN.LE00.IN,Life expectancy,years,67.612
+EGY,Egypt,2002,SP.DYN.LE00.IN,Life expectancy,years,67.846
+EGY,Egypt,2003,SP.DYN.LE00.IN,Life expectancy,years,68.045
+EGY,Egypt,2004,SP.DYN.LE00.IN,Life expectancy,years,68.211
+EGY,Egypt,2005,SP.DYN.LE00.IN,Life expectancy,years,68.355
+EGY,Egypt,2006,SP.DYN.LE00.IN,Life expectancy,years,68.493
+EGY,Egypt,2007,SP.DYN.LE00.IN,Life expectancy,years,68.627
+EGY,Egypt,2008,SP.DYN.LE00.IN,Life expectancy,years,68.761
+EGY,Egypt,2009,SP.DYN.LE00.IN,Life expectancy,years,68.915
+EGY,Egypt,2010,SP.DYN.LE00.IN,Life expectancy,years,69.078
+EGY,Egypt,2011,SP.DYN.LE00.IN,Life expectancy,years,69.232
+EGY,Egypt,2012,SP.DYN.LE00.IN,Life expectancy,years,69.464
+EGY,Egypt,2013,SP.DYN.LE00.IN,Life expectancy,years,69.632
+EGY,Egypt,2014,SP.DYN.LE00.IN,Life expectancy,years,69.911
+EGY,Egypt,2015,SP.DYN.LE00.IN,Life expectancy,years,70.135
+EGY,Egypt,2016,SP.DYN.LE00.IN,Life expectancy,years,70.437
+EGY,Egypt,2017,SP.DYN.LE00.IN,Life expectancy,years,70.709
+EGY,Egypt,2018,SP.DYN.LE00.IN,Life expectancy,years,70.974
+EGY,Egypt,2019,SP.DYN.LE00.IN,Life expectancy,years,71.213
+EGY,Egypt,2020,SP.DYN.LE00.IN,Life expectancy,years,69.79
+EGY,Egypt,2021,SP.DYN.LE00.IN,Life expectancy,years,68.976
+EGY,Egypt,2022,SP.DYN.LE00.IN,Life expectancy,years,71.01
+EGY,Egypt,2023,SP.DYN.LE00.IN,Life expectancy,years,71.633
+EGY,Egypt,2024,SP.DYN.LE00.IN,Life expectancy,years,71.806
+JOR,Jordan,2000,SP.DYN.LE00.IN,Life expectancy,years,71.926
+JOR,Jordan,2001,SP.DYN.LE00.IN,Life expectancy,years,72.141
+JOR,Jordan,2002,SP.DYN.LE00.IN,Life expectancy,years,72.359
+JOR,Jordan,2003,SP.DYN.LE00.IN,Life expectancy,years,72.585
+JOR,Jordan,2004,SP.DYN.LE00.IN,Life expectancy,years,72.788
+JOR,Jordan,2005,SP.DYN.LE00.IN,Life expectancy,years,72.977
+JOR,Jordan,2006,SP.DYN.LE00.IN,Life expectancy,years,73.225
+JOR,Jordan,2007,SP.DYN.LE00.IN,Life expectancy,years,73.407
+JOR,Jordan,2008,SP.DYN.LE00.IN,Life expectancy,years,73.563
+JOR,Jordan,2009,SP.DYN.LE00.IN,Life expectancy,years,73.707
+JOR,Jordan,2010,SP.DYN.LE00.IN,Life expectancy,years,73.797
+JOR,Jordan,2011,SP.DYN.LE00.IN,Life expectancy,years,73.929
+JOR,Jordan,2012,SP.DYN.LE00.IN,Life expectancy,years,74.087
+JOR,Jordan,2013,SP.DYN.LE00.IN,Life expectancy,years,74.282
+JOR,Jordan,2014,SP.DYN.LE00.IN,Life expectancy,years,74.606
+JOR,Jordan,2015,SP.DYN.LE00.IN,Life expectancy,years,75.06
+JOR,Jordan,2016,SP.DYN.LE00.IN,Life expectancy,years,75.55
+JOR,Jordan,2017,SP.DYN.LE00.IN,Life expectancy,years,76.071
+JOR,Jordan,2018,SP.DYN.LE00.IN,Life expectancy,years,76.491
+JOR,Jordan,2019,SP.DYN.LE00.IN,Life expectancy,years,76.865
+JOR,Jordan,2020,SP.DYN.LE00.IN,Life expectancy,years,75.583
+JOR,Jordan,2021,SP.DYN.LE00.IN,Life expectancy,years,74.204
+JOR,Jordan,2022,SP.DYN.LE00.IN,Life expectancy,years,77.088
+JOR,Jordan,2023,SP.DYN.LE00.IN,Life expectancy,years,77.814
+JOR,Jordan,2024,SP.DYN.LE00.IN,Life expectancy,years,77.981
+MAR,Morocco,2000,SP.DYN.LE00.IN,Life expectancy,years,66.794
+MAR,Morocco,2001,SP.DYN.LE00.IN,Life expectancy,years,67.2
+MAR,Morocco,2002,SP.DYN.LE00.IN,Life expectancy,years,67.582
+MAR,Morocco,2003,SP.DYN.LE00.IN,Life expectancy,years,67.958
+MAR,Morocco,2004,SP.DYN.LE00.IN,Life expectancy,years,68.272
+MAR,Morocco,2005,SP.DYN.LE00.IN,Life expectancy,years,68.748
+MAR,Morocco,2006,SP.DYN.LE00.IN,Life expectancy,years,69.157
+MAR,Morocco,2007,SP.DYN.LE00.IN,Life expectancy,years,69.62
+MAR,Morocco,2008,SP.DYN.LE00.IN,Life expectancy,years,70.051
+MAR,Morocco,2009,SP.DYN.LE00.IN,Life expectancy,years,70.454
+MAR,Morocco,2010,SP.DYN.LE00.IN,Life expectancy,years,70.821
+MAR,Morocco,2011,SP.DYN.LE00.IN,Life expectancy,years,71.263
+MAR,Morocco,2012,SP.DYN.LE00.IN,Life expectancy,years,71.674
+MAR,Morocco,2013,SP.DYN.LE00.IN,Life expectancy,years,72.117
+MAR,Morocco,2014,SP.DYN.LE00.IN,Life expectancy,years,72.522
+MAR,Morocco,2015,SP.DYN.LE00.IN,Life expectancy,years,72.894
+MAR,Morocco,2016,SP.DYN.LE00.IN,Life expectancy,years,73.228
+MAR,Morocco,2017,SP.DYN.LE00.IN,Life expectancy,years,73.608
+MAR,Morocco,2018,SP.DYN.LE00.IN,Life expectancy,years,73.946
+MAR,Morocco,2019,SP.DYN.LE00.IN,Life expectancy,years,74.245
+MAR,Morocco,2020,SP.DYN.LE00.IN,Life expectancy,years,73.133
+MAR,Morocco,2021,SP.DYN.LE00.IN,Life expectancy,years,73.385
+MAR,Morocco,2022,SP.DYN.LE00.IN,Life expectancy,years,75.161
+MAR,Morocco,2023,SP.DYN.LE00.IN,Life expectancy,years,75.313
+MAR,Morocco,2024,SP.DYN.LE00.IN,Life expectancy,years,75.493
+SAU,Saudi Arabia,2000,SP.DYN.LE00.IN,Life expectancy,years,72.607
+SAU,Saudi Arabia,2001,SP.DYN.LE00.IN,Life expectancy,years,72.951
+SAU,Saudi Arabia,2002,SP.DYN.LE00.IN,Life expectancy,years,73.296
+SAU,Saudi Arabia,2003,SP.DYN.LE00.IN,Life expectancy,years,73.657
+SAU,Saudi Arabia,2004,SP.DYN.LE00.IN,Life expectancy,years,74.027
+SAU,Saudi Arabia,2005,SP.DYN.LE00.IN,Life expectancy,years,74.4
+SAU,Saudi Arabia,2006,SP.DYN.LE00.IN,Life expectancy,years,74.762
+SAU,Saudi Arabia,2007,SP.DYN.LE00.IN,Life expectancy,years,75.066
+SAU,Saudi Arabia,2008,SP.DYN.LE00.IN,Life expectancy,years,75.301
+SAU,Saudi Arabia,2009,SP.DYN.LE00.IN,Life expectancy,years,75.447
+SAU,Saudi Arabia,2010,SP.DYN.LE00.IN,Life expectancy,years,75.616
+SAU,Saudi Arabia,2011,SP.DYN.LE00.IN,Life expectancy,years,75.808
+SAU,Saudi Arabia,2012,SP.DYN.LE00.IN,Life expectancy,years,76.09
+SAU,Saudi Arabia,2013,SP.DYN.LE00.IN,Life expectancy,years,76.517
+SAU,Saudi Arabia,2014,SP.DYN.LE00.IN,Life expectancy,years,77.116
+SAU,Saudi Arabia,2015,SP.DYN.LE00.IN,Life expectancy,years,77.776
+SAU,Saudi Arabia,2016,SP.DYN.LE00.IN,Life expectancy,years,78.354
+SAU,Saudi Arabia,2017,SP.DYN.LE00.IN,Life expectancy,years,78.721
+SAU,Saudi Arabia,2018,SP.DYN.LE00.IN,Life expectancy,years,78.75
+SAU,Saudi Arabia,2019,SP.DYN.LE00.IN,Life expectancy,years,78.313
+SAU,Saudi Arabia,2020,SP.DYN.LE00.IN,Life expectancy,years,77.596
+SAU,Saudi Arabia,2021,SP.DYN.LE00.IN,Life expectancy,years,77.089
+SAU,Saudi Arabia,2022,SP.DYN.LE00.IN,Life expectancy,years,77.31
+SAU,Saudi Arabia,2023,SP.DYN.LE00.IN,Life expectancy,years,78.732
+SAU,Saudi Arabia,2024,SP.DYN.LE00.IN,Life expectancy,years,78.982
+TUR,Turkey,2000,SP.DYN.LE00.IN,Life expectancy,years,71.931
+TUR,Turkey,2001,SP.DYN.LE00.IN,Life expectancy,years,72.271
+TUR,Turkey,2002,SP.DYN.LE00.IN,Life expectancy,years,72.605
+TUR,Turkey,2003,SP.DYN.LE00.IN,Life expectancy,years,72.906
+TUR,Turkey,2004,SP.DYN.LE00.IN,Life expectancy,years,73.223
+TUR,Turkey,2005,SP.DYN.LE00.IN,Life expectancy,years,73.51
+TUR,Turkey,2006,SP.DYN.LE00.IN,Life expectancy,years,73.804
+TUR,Turkey,2007,SP.DYN.LE00.IN,Life expectancy,years,74.129
+TUR,Turkey,2008,SP.DYN.LE00.IN,Life expectancy,years,74.38
+TUR,Turkey,2009,SP.DYN.LE00.IN,Life expectancy,years,74.679
+TUR,Turkey,2010,SP.DYN.LE00.IN,Life expectancy,years,74.964
+TUR,Turkey,2011,SP.DYN.LE00.IN,Life expectancy,years,74.823
+TUR,Turkey,2012,SP.DYN.LE00.IN,Life expectancy,years,75.552
+TUR,Turkey,2013,SP.DYN.LE00.IN,Life expectancy,years,76.171
+TUR,Turkey,2014,SP.DYN.LE00.IN,Life expectancy,years,76.452
+TUR,Turkey,2015,SP.DYN.LE00.IN,Life expectancy,years,76.539
+TUR,Turkey,2016,SP.DYN.LE00.IN,Life expectancy,years,76.595
+TUR,Turkey,2017,SP.DYN.LE00.IN,Life expectancy,years,77.037
+TUR,Turkey,2018,SP.DYN.LE00.IN,Life expectancy,years,77.454
+TUR,Turkey,2019,SP.DYN.LE00.IN,Life expectancy,years,77.737
+TUR,Turkey,2020,SP.DYN.LE00.IN,Life expectancy,years,76.525
+TUR,Turkey,2021,SP.DYN.LE00.IN,Life expectancy,years,75.722
+TUR,Turkey,2022,SP.DYN.LE00.IN,Life expectancy,years,77.591
+TUR,Turkey,2023,SP.DYN.LE00.IN,Life expectancy,years,77.156
+TUR,Turkey,2024,SP.DYN.LE00.IN,Life expectancy,years,77.421
+EGY,Egypt,2000,SP.POP.TOTL,Population,people,73083284
+EGY,Egypt,2001,SP.POP.TOTL,Population,people,74652029
+EGY,Egypt,2002,SP.POP.TOTL,Population,people,76239137
+EGY,Egypt,2003,SP.POP.TOTL,Population,people,77853548
+EGY,Egypt,2004,SP.POP.TOTL,Population,people,79477443
+EGY,Egypt,2005,SP.POP.TOTL,Population,people,81101004
+EGY,Egypt,2006,SP.POP.TOTL,Population,people,82700403
+EGY,Egypt,2007,SP.POP.TOTL,Population,people,84276225
+EGY,Egypt,2008,SP.POP.TOTL,Population,people,85864789
+EGY,Egypt,2009,SP.POP.TOTL,Population,people,87501636
+EGY,Egypt,2010,SP.POP.TOTL,Population,people,89196072
+EGY,Egypt,2011,SP.POP.TOTL,Population,people,91093059
+EGY,Egypt,2012,SP.POP.TOTL,Population,people,93161001
+EGY,Egypt,2013,SP.POP.TOTL,Population,people,95333553
+EGY,Egypt,2014,SP.POP.TOTL,Population,people,97528654
+EGY,Egypt,2015,SP.POP.TOTL,Population,people,99597342
+EGY,Egypt,2016,SP.POP.TOTL,Population,people,101644589
+EGY,Egypt,2017,SP.POP.TOTL,Population,people,103696057
+EGY,Egypt,2018,SP.POP.TOTL,Population,people,105682094
+EGY,Egypt,2019,SP.POP.TOTL,Population,people,107553158
+EGY,Egypt,2020,SP.POP.TOTL,Population,people,109315124
+EGY,Egypt,2021,SP.POP.TOTL,Population,people,110957008
+EGY,Egypt,2022,SP.POP.TOTL,Population,people,112618250
+EGY,Egypt,2023,SP.POP.TOTL,Population,people,114535772
+EGY,Egypt,2024,SP.POP.TOTL,Population,people,116538258
+JOR,Jordan,2000,SP.POP.TOTL,Population,people,5386945
+JOR,Jordan,2001,SP.POP.TOTL,Population,people,5498894
+JOR,Jordan,2002,SP.POP.TOTL,Population,people,5616066
+JOR,Jordan,2003,SP.POP.TOTL,Population,people,5741828
+JOR,Jordan,2004,SP.POP.TOTL,Population,people,5882061
+JOR,Jordan,2005,SP.POP.TOTL,Population,people,6029587
+JOR,Jordan,2006,SP.POP.TOTL,Population,people,6427371
+JOR,Jordan,2007,SP.POP.TOTL,Population,people,6827227
+JOR,Jordan,2008,SP.POP.TOTL,Population,people,6989866
+JOR,Jordan,2009,SP.POP.TOTL,Population,people,7141753
+JOR,Jordan,2010,SP.POP.TOTL,Population,people,7297043
+JOR,Jordan,2011,SP.POP.TOTL,Population,people,7480424
+JOR,Jordan,2012,SP.POP.TOTL,Population,people,7587127
+JOR,Jordan,2013,SP.POP.TOTL,Population,people,7991809
+JOR,Jordan,2014,SP.POP.TOTL,Population,people,8791710
+JOR,Jordan,2015,SP.POP.TOTL,Population,people,9544729
+JOR,Jordan,2016,SP.POP.TOTL,Population,people,10006367
+JOR,Jordan,2017,SP.POP.TOTL,Population,people,10234226
+JOR,Jordan,2018,SP.POP.TOTL,Population,people,10462306
+JOR,Jordan,2019,SP.POP.TOTL,Population,people,10671891
+JOR,Jordan,2020,SP.POP.TOTL,Population,people,10865228
+JOR,Jordan,2021,SP.POP.TOTL,Population,people,11066356
+JOR,Jordan,2022,SP.POP.TOTL,Population,people,11256263
+JOR,Jordan,2023,SP.POP.TOTL,Population,people,11439213
+JOR,Jordan,2024,SP.POP.TOTL,Population,people,11552876
+MAR,Morocco,2000,SP.POP.TOTL,Population,people,28423435
+MAR,Morocco,2001,SP.POP.TOTL,Population,people,28814643
+MAR,Morocco,2002,SP.POP.TOTL,Population,people,29198142
+MAR,Morocco,2003,SP.POP.TOTL,Population,people,29571415
+MAR,Morocco,2004,SP.POP.TOTL,Population,people,29953018
+MAR,Morocco,2005,SP.POP.TOTL,Population,people,30358144
+MAR,Morocco,2006,SP.POP.TOTL,Population,people,30771178
+MAR,Morocco,2007,SP.POP.TOTL,Population,people,31186468
+MAR,Morocco,2008,SP.POP.TOTL,Population,people,31606767
+MAR,Morocco,2009,SP.POP.TOTL,Population,people,32030778
+MAR,Morocco,2010,SP.POP.TOTL,Population,people,32467016
+MAR,Morocco,2011,SP.POP.TOTL,Population,people,32912588
+MAR,Morocco,2012,SP.POP.TOTL,Population,people,33355241
+MAR,Morocco,2013,SP.POP.TOTL,Population,people,33787571
+MAR,Morocco,2014,SP.POP.TOTL,Population,people,34204780
+MAR,Morocco,2015,SP.POP.TOTL,Population,people,34607588
+MAR,Morocco,2016,SP.POP.TOTL,Population,people,35023457
+MAR,Morocco,2017,SP.POP.TOTL,Population,people,35446392
+MAR,Morocco,2018,SP.POP.TOTL,Population,people,35839760
+MAR,Morocco,2019,SP.POP.TOTL,Population,people,36210898
+MAR,Morocco,2020,SP.POP.TOTL,Population,people,36584208
+MAR,Morocco,2021,SP.POP.TOTL,Population,people,36954442
+MAR,Morocco,2022,SP.POP.TOTL,Population,people,37329064
+MAR,Morocco,2023,SP.POP.TOTL,Population,people,37712505
+MAR,Morocco,2024,SP.POP.TOTL,Population,people,38081173
+SAU,Saudi Arabia,2000,SP.POP.TOTL,Population,people,16177722
+SAU,Saudi Arabia,2001,SP.POP.TOTL,Population,people,17041397
+SAU,Saudi Arabia,2002,SP.POP.TOTL,Population,people,17910910
+SAU,Saudi Arabia,2003,SP.POP.TOTL,Population,people,18786767
+SAU,Saudi Arabia,2004,SP.POP.TOTL,Population,people,19669480
+SAU,Saudi Arabia,2005,SP.POP.TOTL,Population,people,20559890
+SAU,Saudi Arabia,2006,SP.POP.TOTL,Population,people,21459144
+SAU,Saudi Arabia,2007,SP.POP.TOTL,Population,people,22368313
+SAU,Saudi Arabia,2008,SP.POP.TOTL,Population,people,23287877
+SAU,Saudi Arabia,2009,SP.POP.TOTL,Population,people,24217654
+SAU,Saudi Arabia,2010,SP.POP.TOTL,Population,people,23978487
+SAU,Saudi Arabia,2011,SP.POP.TOTL,Population,people,25091867
+SAU,Saudi Arabia,2012,SP.POP.TOTL,Population,people,26168861
+SAU,Saudi Arabia,2013,SP.POP.TOTL,Population,people,27624004
+SAU,Saudi Arabia,2014,SP.POP.TOTL,Population,people,28309273
+SAU,Saudi Arabia,2015,SP.POP.TOTL,Population,people,29816382
+SAU,Saudi Arabia,2016,SP.POP.TOTL,Population,people,30954198
+SAU,Saudi Arabia,2017,SP.POP.TOTL,Population,people,30977355
+SAU,Saudi Arabia,2018,SP.POP.TOTL,Population,people,30196281
+SAU,Saudi Arabia,2019,SP.POP.TOTL,Population,people,30063799
+SAU,Saudi Arabia,2020,SP.POP.TOTL,Population,people,31552510
+SAU,Saudi Arabia,2021,SP.POP.TOTL,Population,people,30784383
+SAU,Saudi Arabia,2022,SP.POP.TOTL,Population,people,32175224
+SAU,Saudi Arabia,2023,SP.POP.TOTL,Population,people,33702731
+SAU,Saudi Arabia,2024,SP.POP.TOTL,Population,people,35300280
+TUR,Turkey,2000,SP.POP.TOTL,Population,people,65425961
+TUR,Turkey,2001,SP.POP.TOTL,Population,people,66245128
+TUR,Turkey,2002,SP.POP.TOTL,Population,people,67048795
+TUR,Turkey,2003,SP.POP.TOTL,Population,people,67831730
+TUR,Turkey,2004,SP.POP.TOTL,Population,people,68592617
+TUR,Turkey,2005,SP.POP.TOTL,Population,people,69329557
+TUR,Turkey,2006,SP.POP.TOTL,Population,people,70045349
+TUR,Turkey,2007,SP.POP.TOTL,Population,people,70158112
+TUR,Turkey,2008,SP.POP.TOTL,Population,people,71051678
+TUR,Turkey,2009,SP.POP.TOTL,Population,people,72039206
+TUR,Turkey,2010,SP.POP.TOTL,Population,people,73142150
+TUR,Turkey,2011,SP.POP.TOTL,Population,people,74223629
+TUR,Turkey,2012,SP.POP.TOTL,Population,people,75175827
+TUR,Turkey,2013,SP.POP.TOTL,Population,people,76147624
+TUR,Turkey,2014,SP.POP.TOTL,Population,people,77181884
+TUR,Turkey,2015,SP.POP.TOTL,Population,people,78218479
+TUR,Turkey,2016,SP.POP.TOTL,Population,people,79277962
+TUR,Turkey,2017,SP.POP.TOTL,Population,people,80312698
+TUR,Turkey,2018,SP.POP.TOTL,Population,people,81407204
+TUR,Turkey,2019,SP.POP.TOTL,Population,people,82579440
+TUR,Turkey,2020,SP.POP.TOTL,Population,people,83384680
+TUR,Turkey,2021,SP.POP.TOTL,Population,people,84147318
+TUR,Turkey,2022,SP.POP.TOTL,Population,people,84979913
+TUR,Turkey,2023,SP.POP.TOTL,Population,people,85325965
+TUR,Turkey,2024,SP.POP.TOTL,Population,people,85518661
+EGY,Egypt,2000,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.98
+EGY,Egypt,2001,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.26
+EGY,Egypt,2002,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.01
+EGY,Egypt,2003,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.91
+EGY,Egypt,2004,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.32
+EGY,Egypt,2005,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.049
+EGY,Egypt,2006,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.49
+EGY,Egypt,2007,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.8
+EGY,Egypt,2008,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.517
+EGY,Egypt,2009,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.087
+EGY,Egypt,2010,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.757
+EGY,Egypt,2011,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.849
+EGY,Egypt,2012,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.597
+EGY,Egypt,2013,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.154
+EGY,Egypt,2014,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.105
+EGY,Egypt,2015,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.052
+EGY,Egypt,2016,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.45
+EGY,Egypt,2017,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.767
+EGY,Egypt,2018,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.855
+EGY,Egypt,2019,SL.UEM.TOTL.ZS,Unemployment,% of labour force,7.851
+EGY,Egypt,2020,SL.UEM.TOTL.ZS,Unemployment,% of labour force,7.974
+EGY,Egypt,2021,SL.UEM.TOTL.ZS,Unemployment,% of labour force,7.441
+EGY,Egypt,2022,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.546
+EGY,Egypt,2023,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.753
+EGY,Egypt,2024,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.817
+JOR,Jordan,2000,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.7
+JOR,Jordan,2001,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14.7
+JOR,Jordan,2002,SL.UEM.TOTL.ZS,Unemployment,% of labour force,15.3
+JOR,Jordan,2003,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14.5
+JOR,Jordan,2004,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14.626
+JOR,Jordan,2005,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14.8
+JOR,Jordan,2006,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14
+JOR,Jordan,2007,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.1
+JOR,Jordan,2008,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.7
+JOR,Jordan,2009,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.9
+JOR,Jordan,2010,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.5
+JOR,Jordan,2011,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.9
+JOR,Jordan,2012,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.2
+JOR,Jordan,2013,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.6
+JOR,Jordan,2014,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.9
+JOR,Jordan,2015,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.075
+JOR,Jordan,2016,SL.UEM.TOTL.ZS,Unemployment,% of labour force,15.275
+JOR,Jordan,2017,SL.UEM.TOTL.ZS,Unemployment,% of labour force,18.12
+JOR,Jordan,2018,SL.UEM.TOTL.ZS,Unemployment,% of labour force,18.257
+JOR,Jordan,2019,SL.UEM.TOTL.ZS,Unemployment,% of labour force,16.801
+JOR,Jordan,2020,SL.UEM.TOTL.ZS,Unemployment,% of labour force,19.213
+JOR,Jordan,2021,SL.UEM.TOTL.ZS,Unemployment,% of labour force,19.837
+JOR,Jordan,2022,SL.UEM.TOTL.ZS,Unemployment,% of labour force,18.2
+JOR,Jordan,2023,SL.UEM.TOTL.ZS,Unemployment,% of labour force,16.62
+JOR,Jordan,2024,SL.UEM.TOTL.ZS,Unemployment,% of labour force,16.693
+MAR,Morocco,2000,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.58
+MAR,Morocco,2001,SL.UEM.TOTL.ZS,Unemployment,% of labour force,12.46
+MAR,Morocco,2002,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.59
+MAR,Morocco,2003,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.92
+MAR,Morocco,2004,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.83
+MAR,Morocco,2005,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.01
+MAR,Morocco,2006,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.67
+MAR,Morocco,2007,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.56
+MAR,Morocco,2008,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.57
+MAR,Morocco,2009,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.96
+MAR,Morocco,2010,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.09
+MAR,Morocco,2011,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.91
+MAR,Morocco,2012,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.99
+MAR,Morocco,2013,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.23
+MAR,Morocco,2014,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.7
+MAR,Morocco,2015,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.46
+MAR,Morocco,2016,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.3
+MAR,Morocco,2017,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.22
+MAR,Morocco,2018,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.272
+MAR,Morocco,2019,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.191
+MAR,Morocco,2020,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.189
+MAR,Morocco,2021,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.551
+MAR,Morocco,2022,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.413
+MAR,Morocco,2023,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.896
+MAR,Morocco,2024,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.103
+SAU,Saudi Arabia,2000,SL.UEM.TOTL.ZS,Unemployment,% of labour force,4.57
+SAU,Saudi Arabia,2001,SL.UEM.TOTL.ZS,Unemployment,% of labour force,4.618
+SAU,Saudi Arabia,2002,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.265
+SAU,Saudi Arabia,2003,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.563
+SAU,Saudi Arabia,2004,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.822
+SAU,Saudi Arabia,2005,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.051
+SAU,Saudi Arabia,2006,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.254
+SAU,Saudi Arabia,2007,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.734
+SAU,Saudi Arabia,2008,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.085
+SAU,Saudi Arabia,2009,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.377
+SAU,Saudi Arabia,2010,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.55
+SAU,Saudi Arabia,2011,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.77
+SAU,Saudi Arabia,2012,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.622
+SAU,Saudi Arabia,2013,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.6
+SAU,Saudi Arabia,2014,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.877
+SAU,Saudi Arabia,2015,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.6
+SAU,Saudi Arabia,2016,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.6
+SAU,Saudi Arabia,2017,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.89
+SAU,Saudi Arabia,2018,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.029
+SAU,Saudi Arabia,2019,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.636
+SAU,Saudi Arabia,2020,SL.UEM.TOTL.ZS,Unemployment,% of labour force,7.66
+SAU,Saudi Arabia,2021,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.621
+SAU,Saudi Arabia,2022,SL.UEM.TOTL.ZS,Unemployment,% of labour force,5.589
+SAU,Saudi Arabia,2023,SL.UEM.TOTL.ZS,Unemployment,% of labour force,4.008
+SAU,Saudi Arabia,2024,SL.UEM.TOTL.ZS,Unemployment,% of labour force,3.518
+TUR,Turkey,2000,SL.UEM.TOTL.ZS,Unemployment,% of labour force,6.495
+TUR,Turkey,2001,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.381
+TUR,Turkey,2002,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.358
+TUR,Turkey,2003,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.542
+TUR,Turkey,2004,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.838
+TUR,Turkey,2005,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.636
+TUR,Turkey,2006,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.227
+TUR,Turkey,2007,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.285
+TUR,Turkey,2008,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.965
+TUR,Turkey,2009,SL.UEM.TOTL.ZS,Unemployment,% of labour force,14.026
+TUR,Turkey,2010,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.879
+TUR,Turkey,2011,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.789
+TUR,Turkey,2012,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.21
+TUR,Turkey,2013,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.713
+TUR,Turkey,2014,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.901
+TUR,Turkey,2015,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.304
+TUR,Turkey,2016,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.899
+TUR,Turkey,2017,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.919
+TUR,Turkey,2018,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.956
+TUR,Turkey,2019,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.73
+TUR,Turkey,2020,SL.UEM.TOTL.ZS,Unemployment,% of labour force,13.148
+TUR,Turkey,2021,SL.UEM.TOTL.ZS,Unemployment,% of labour force,11.969
+TUR,Turkey,2022,SL.UEM.TOTL.ZS,Unemployment,% of labour force,10.465
+TUR,Turkey,2023,SL.UEM.TOTL.ZS,Unemployment,% of labour force,9.388
+TUR,Turkey,2024,SL.UEM.TOTL.ZS,Unemployment,% of labour force,8.8

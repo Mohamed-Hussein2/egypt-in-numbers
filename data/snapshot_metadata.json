@@ -1,0 +1,25 @@
+{
+  "source": "World Bank API (api.worldbank.org)",
+  "fetched_on": "2026-12-12",
+  "countries": {
+    "EGY": "Egypt",
+    "SAU": "Saudi Arabia",
+    "TUR": "Turkey",
+    "MAR": "Morocco",
+    "JOR": "Jordan"
+  },
+  "indicators": {
+    "NY.GDP.PCAP.CD": "GDP per capita",
+    "NY.GDP.MKTP.KD.ZG": "GDP growth",
+    "FP.CPI.TOTL.ZG": "Inflation",
+    "SL.UEM.TOTL.ZS": "Unemployment",
+    "SP.POP.TOTL": "Population",
+    "IT.NET.USER.ZS": "Internet users",
+    "SP.DYN.LE00.IN": "Life expectancy"
+  },
+  "years": [
+    2000,
+    2024
+  ],
+  "rows": 875
+}
