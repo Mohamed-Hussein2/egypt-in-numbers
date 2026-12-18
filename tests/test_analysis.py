@@ -1,5 +1,6 @@
 from src.analysis import (
     change_over_period,
+    describe_change,
     filter_data,
     format_value,
     latest_values,
@@ -53,3 +54,19 @@ def test_format_value():
     assert format_value(116_000_000, "population") == "116.0M"
     assert format_value(71.53, "years") == "71.5 years"
     assert format_value(None, "money") == "—"
+
+
+def test_describe_change_percent_indicator_uses_points():
+    result = {"start": 8.0, "end": 28.0, "pct": 250.0}
+    assert describe_change(result, "percent") == "+20.0 percentage points"
+
+
+def test_describe_change_level_indicator_uses_percent():
+    result = {"start": 100.0, "end": 150.0, "pct": 50.0}
+    assert describe_change(result, "money") == "+50.0%"
+
+
+def test_describe_change_missing_pct_is_empty():
+    result = {"start": 0.0, "end": 5.0, "pct": None}
+    assert describe_change(result, "money") == ""
+    assert describe_change(None, "percent") == ""

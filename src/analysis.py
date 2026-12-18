@@ -61,6 +61,22 @@ def change_over_period(df, country, indicator, start_year, end_year):
     }
 
 
+def describe_change(result, kind):
+    """Short text for a change result.
+
+    Percent indicators (inflation, unemployment, internet users)
+    change in percentage points, not percent: going from 8% to 28%
+    is +20 percentage points, and calling it +250% misleads.
+    """
+    if result is None:
+        return ""
+    if kind == "percent":
+        return f"{result['end'] - result['start']:+.1f} percentage points"
+    if result["pct"] is None:
+        return ""
+    return f"{result['pct']:+.1f}%"
+
+
 def rank_in_year(df, indicator, year):
     """Countries ranked for one indicator in one year, best value first.
 

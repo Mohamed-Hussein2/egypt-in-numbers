@@ -13,6 +13,7 @@ import streamlit as st
 
 from src.analysis import (
     change_over_period,
+    describe_change,
     filter_data,
     format_value,
     latest_values,
@@ -159,13 +160,12 @@ def main():
             )
         else:
             kind = LABEL_TO_KIND[change_indicator]
-            pct = (
-                f" ({result['pct']:+.1f}%)" if result["pct"] is not None else ""
-            )
+            change = describe_change(result, kind)
+            suffix = f" ({change})" if change else ""
             st.write(
                 f"Egypt's {change_indicator.lower()} went from "
                 f"**{format_value(result['start'], kind)}** in {start} to "
-                f"**{format_value(result['end'], kind)}** in {end}{pct}."
+                f"**{format_value(result['end'], kind)}** in {end}{suffix}."
             )
 
     with compare:
