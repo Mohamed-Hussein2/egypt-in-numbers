@@ -66,12 +66,16 @@ def describe_change(result, kind):
 
     Percent indicators (inflation, unemployment, internet users)
     change in percentage points, not percent: going from 8% to 28%
-    is +20 percentage points, and calling it +250% misleads.
+    is +20 percentage points, and calling it +250% misleads. Life
+    expectancy changes in years for the same reason: gaining 3.5
+    years says more than +5.0%.
     """
     if result is None:
         return ""
     if kind == "percent":
         return f"{result['end'] - result['start']:+.1f} percentage points"
+    if kind == "years":
+        return f"{result['end'] - result['start']:+.1f} years"
     if result["pct"] is None:
         return ""
     return f"{result['pct']:+.1f}%"

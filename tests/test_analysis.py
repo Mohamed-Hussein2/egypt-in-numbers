@@ -61,6 +61,11 @@ def test_describe_change_percent_indicator_uses_points():
     assert describe_change(result, "percent") == "+20.0 percentage points"
 
 
+def test_describe_change_life_expectancy_uses_years():
+    result = {"start": 68.0, "end": 71.5, "pct": 5.1}
+    assert describe_change(result, "years") == "+3.5 years"
+
+
 def test_describe_change_level_indicator_uses_percent():
     result = {"start": 100.0, "end": 150.0, "pct": 50.0}
     assert describe_change(result, "money") == "+50.0%"
