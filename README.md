@@ -57,7 +57,9 @@ Four tabs:
 
 The sidebar filters countries and years. Headline numbers always use
 each country's latest available year, and the year is shown, because
-countries do not all report on the same schedule.
+countries do not all report on the same schedule. The latest-value
+tables under the charts follow the country filter, but not the year
+slider, for the same reason.
 
 ## Running it
 

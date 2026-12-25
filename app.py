@@ -95,6 +95,9 @@ def main():
         return
 
     view = filter_data(df, countries=selected, year_range=years)
+    # Latest-value tables follow the country filter but not the year
+    # slider: they always show each selected country's latest year.
+    by_country = filter_data(df, countries=selected)
 
     overview, economy, people, compare = st.tabs(
         ["Overview", "Economy", "People & society", "Compare"]
@@ -127,7 +130,7 @@ def main():
             line_chart(view, "GDP per capita"), use_container_width=True
         )
         st.dataframe(
-            latest_table(df, "GDP per capita"),
+            latest_table(by_country, "GDP per capita"),
             hide_index=True,
             use_container_width=True,
         )
@@ -137,7 +140,7 @@ def main():
             st.subheader(indicator)
             st.plotly_chart(line_chart(view, indicator), use_container_width=True)
             st.dataframe(
-                latest_table(df, indicator),
+                latest_table(by_country, indicator),
                 hide_index=True,
                 use_container_width=True,
             )
